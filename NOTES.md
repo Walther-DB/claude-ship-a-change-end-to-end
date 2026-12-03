@@ -4,9 +4,12 @@
 
 Add `updateUser` to `db/store.js`, then add `PUT /users/:id` to
 `routes/users.js`: 400 when `name` or `email` is missing, not a string or blank,
-404 when the user does not exist, and 200 with the updated user otherwise. The
-endpoint plan was approved without changes. It was proposed in the chat, not in
-Claude Code's plan mode. Before building, a `CLAUDE.md` was added.
+404 when the user does not exist, and 200 with the updated user otherwise.
+
+I (the author) approved the plan without changes before any endpoint code was
+written, and the build followed it. Claude proposed the plan in the chat, and
+approval happened in that conversation, in auto mode, not through Claude Code's
+plan mode. Before building, a `CLAUDE.md` was added.
 
 ## Model
 
